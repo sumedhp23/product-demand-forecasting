@@ -1,13 +1,13 @@
 # Product Demand Forecasting & Inventory Intelligence System
 
-## 📌 Overview
+## Overview
 This project is an end-to-end data engineering and analytics system designed to forecast product demand and analyze inventory risk for a retail paint and hardware business model.
 
 The system uses synthetically generated data inspired by real-world retail workflows to ensure data confidentiality while preserving realistic demand behavior. It demonstrates the complete data lifecycle — from data generation and storage to analytics, forecasting, API exposure, and business dashboards.
 
 ---
 
-## 🧱 System Architecture
+## System Architecture
 
 Synthetic Data  
 → Python ETL  
@@ -21,7 +21,7 @@ Each layer has a clearly defined responsibility and mirrors real-world data plat
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Programming:** Python  
 - **Data Engineering:** PostgreSQL, SQL, SQLAlchemy  
@@ -33,7 +33,7 @@ Each layer has a clearly defined responsibility and mirrors real-world data plat
 
 ---
 
-## 📊 Dataset
+## Dataset
 The dataset is synthetically generated using Python to simulate realistic retail demand patterns across:
 - Industrial paints
 - Commercial paints
@@ -44,7 +44,7 @@ No proprietary or confidential company data is used.
 
 ---
 
-## 🔄 Data Pipeline
+## Data Pipeline
 
 1. Generate synthetic product and order data  
 2. Load structured data into PostgreSQL  
@@ -55,12 +55,12 @@ No proprietary or confidential company data is used.
 
 ---
 
-## 🤖 Demand Forecasting
+## Demand Forecasting
 A regression-based forecasting model is trained on historical demand using time-based features. Model performance is evaluated using **Mean Absolute Error (MAE)**, allowing forecast accuracy to be interpreted in business units.
 
 ---
 
-## 🌐 API Endpoints (FastAPI)
+## API Endpoints (FastAPI)
 
 - `/` — Health check  
 - `/demand-by-category` — Aggregated demand by product category  
@@ -70,7 +70,7 @@ FastAPI also provides interactive Swagger documentation at `/docs`.
 
 ---
 
-## 📈 Dashboards
+## Dashboards
 Interactive Tableau dashboards visualize:
 - Total demand by product category
 - Daily demand trends over time
@@ -80,7 +80,7 @@ These dashboards enable business-friendly, data-driven decision-making.
 
 ---
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 ```bash
 # Activate virtual environment
@@ -100,3 +100,10 @@ python src/ml_forecast.py
 
 # Start FastAPI backend
 uvicorn src.api:app --reload
+```
+
+---
+
+## Links
+
+- Live Tableau Dashboard: https://public.tableau.com/app/profile/sumedh.patil3457/viz/ProductDemandForecastingDashboard/Dashboard1?publish=yes
